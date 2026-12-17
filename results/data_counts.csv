@@ -1,0 +1,4 @@
+,REAL,FAKE
+train,45000,43831
+validation,5000,4871
+test,10000,10000
